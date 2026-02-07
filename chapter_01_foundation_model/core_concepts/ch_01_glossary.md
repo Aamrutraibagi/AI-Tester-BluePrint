@@ -1,7 +1,7 @@
 # Chapter 1 Glossary
 
 - **Author:** Amrut Raibagi
-- **Role:** Principal SDET
+- **Role:** Senior Automation Tester
 - **Website:** [ASR_Automation_Diaries](https://www.youtube.com/@ASR_Tester/)
 - **LinkedIn:** [linkedin.com/in/amrutraibagi/](https://www.linkedin.com/in/amrutraibagi/)
 

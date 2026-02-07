@@ -1,10 +1,9 @@
 # Anti Gravity Setup ⭐ PRIMARY
 
-- **Author:** Pramod Dutta
-- **Role:** Principal SDET
-- **Website:** [The Testing Academy](https://thetestingacademy.com/)
-- **LinkedIn:** [linkedin.com/in/pramoddutta](https://www.linkedin.com/in/pramoddutta/)
-
+- **Author:** Amrut Raibagi
+- **Role:** Senior Automation Tester
+- **Website:** [ASR_Automation_Diaries](https://www.youtube.com/@ASR_Tester/)
+- **LinkedIn:** [linkedin.com/in/amrutraibagi/](https://www.linkedin.com/in/amrutraibagi/)
 ---
 
 > **Recommended Tool** - Google's Anti Gravity is a powerful AI coding assistant with excellent support for test automation workflows.
