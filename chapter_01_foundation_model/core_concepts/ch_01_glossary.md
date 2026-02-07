@@ -1,9 +1,9 @@
 # Chapter 1 Glossary
 
-- **Author:** Pramod Dutta
+- **Author:** Amrut Raibagi
 - **Role:** Principal SDET
-- **Website:** [The Testing Academy](https://thetestingacademy.com/)
-- **LinkedIn:** [linkedin.com/in/pramoddutta](https://www.linkedin.com/in/pramoddutta/)
+- **Website:** [ASR_Automation_Diaries](https://www.youtube.com/@ASR_Tester/)
+- **LinkedIn:** [linkedin.com/in/amrutraibagi/](https://www.linkedin.com/in/amrutraibagi/)
 
 ---
 
